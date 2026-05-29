@@ -1,0 +1,43 @@
+{
+  "folders": [
+    {
+      "name": "MVE Sud-Kivu — Tableau de Bord",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "liveServer.settings.root": "/",
+    "liveServer.settings.file": "SudKivu_MVE_Slideshow.html",
+    "liveServer.settings.port": 5501
+  },
+  "extensions": {
+    "recommendations": [
+      "ritwickdey.liveserver",
+      "esbenp.prettier-vscode",
+      "ms-python.python",
+      "ecmel.vscode-html-css",
+      "formulahendry.auto-rename-tag"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Slideshow (Safari)",
+        "type": "node",
+        "request": "launch",
+        "runtimeExecutable": "open",
+        "runtimeArgs": ["-a", "Safari", "${workspaceFolder}/SudKivu_MVE_Slideshow.html"],
+        "skipFiles": ["<node_internals>/**"]
+      },
+      {
+        "name": "Carte Alertes (Safari)",
+        "type": "node",
+        "request": "launch",
+        "runtimeExecutable": "open",
+        "runtimeArgs": ["-a", "Safari", "${workspaceFolder}/SudKivu_Alertes_MVE.html"],
+        "skipFiles": ["<node_internals>/**"]
+      }
+    ]
+  }
+}

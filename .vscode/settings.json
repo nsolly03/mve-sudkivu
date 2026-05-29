@@ -1,0 +1,33 @@
+{
+  "liveServer.settings.root": "/",
+  "liveServer.settings.file": "SudKivu_MVE_Slideshow.html",
+  "liveServer.settings.port": 5501,
+  "liveServer.settings.donotShowInfoMsg": true,
+
+  "files.associations": {
+    "*.html": "html"
+  },
+
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/venv": true,
+    "**/*.log": true,
+    "**/outputs_*": true,
+    "**/*.zip": true
+  },
+
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/venv": true,
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/~$*": true
+  },
+
+  "html.format.wrapLineLength": 120,
+  "html.format.preserveNewLines": true
+}

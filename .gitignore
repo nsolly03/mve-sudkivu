@@ -1,0 +1,14 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.pptx
+*.docx
+~$*
+outputs_*/
+00_raw_data/
+01_cleaning/
+02_analysis/
+03_newsletter/
